@@ -8,7 +8,7 @@ export const aboutIntro = {
     // Team content from the business plan. Everyone but the Director is
     // described by role only: see MENTORING_LEAD_NAMING in PLACEHOLDERS.md.
     'The Provision Pathway is led by Director Ben Poulter, who runs the business, mentors young people and writes every Pathway Report. Ben holds an MSc in Psychology and a BA in Educational Studies, and has 8 years\u2019 experience in behaviour, welfare and pastoral leadership, SEMH, alternative provision and post-16 pathways.',
-    'Our Mentoring Lead leads Pathway Mentoring and is our Designated Safeguarding Lead, with 16 years\u2019 experience across mainstream education, alternative provision, youth justice, community engagement and educational leadership. Our qualified SENCO provides specialist SEND advice, EHCP support and guidance on educational pathways, and holds First Class Honours in Special Educational Needs and Disability and the NPQ for SENCOs. Our Operations Lead supports the Director with the day-to-day running of the business.',
+    'Our Mentoring Lead leads Pathway Mentoring and is our Designated Safeguarding Lead, with 16 years\u2019 experience across mainstream education, alternative provision, youth justice, community engagement and educational leadership.',
   ],
 };
 

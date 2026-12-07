@@ -40,7 +40,7 @@ export default function Band({
     styles.section,
     ruleAbove ? styles.ruleAbove : '',
     wideText ? styles.wideText : '',
-    watermark ? '' : styles.noWatermark,
+    watermark ? styles.hasWatermark : styles.noWatermark,
   ]
     .filter(Boolean)
     .join(' ');

@@ -122,7 +122,7 @@ export const privacyPolicy: LegalPageContent = {
       blocks: [
         draftNotice,
         `${company} (company number ${companyNumber}) is the data controller for the personal information collected through this website. Our registered address is ${address}. Our data protection contact is ${dpContact}, who you can reach at ${emailLink}.`,
-        'We are registered with the Information Commissioner’s Office (ICO). Our registration number is available on request.',
+        'We are registered with the Information Commissioner’s Office (ICO). Our registration number is ZC315269.',
         'This policy explains what personal data we collect through this website, why we collect it, how we use it, and your rights under UK GDPR and the Data Protection Act 2018.',
       ],
     },

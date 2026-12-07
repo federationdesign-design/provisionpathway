@@ -2,7 +2,6 @@
 import Link from 'next/link';
 import { footer, nav } from '../content/homepage';
 import CookieSettingsButton from './CookieSettingsButton';
-import ServicesNavButton from './ServicesNavButton';
 import styles from './Footer.module.css';
 
 export default function Footer() {
@@ -12,16 +11,9 @@ export default function Footer() {
         <ul className={styles.navList}>
           {nav.map((item) => (
             <li key={item.label}>
-              {'href' in item ? (
-                <Link className={styles.navLink} href={item.href}>
-                  {item.label}
-                </Link>
-              ) : (
-                <ServicesNavButton
-                  className={`${styles.navLink} ${styles.navButton}`}
-                  label={item.label}
-                />
-              )}
+              <Link className={styles.navLink} href={item.href}>
+                {item.label}
+              </Link>
             </li>
           ))}
         </ul>

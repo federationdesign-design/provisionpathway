@@ -4,8 +4,8 @@ Marketing site for The Provision Pathway, a SEND consultancy in Warwickshire.
 Built mobile first, with the desktop layout added on top from 1024px. Design
 comps live in `reference/`.
 
-Pages: `/` home and `/about`. Contact is not built yet; its navigation item
-links to the footer.
+Pages: `/` home, `/who-we-help`, `/services`, `/about` and `/contact`, plus
+the three legal pages.
 
 ## Stack
 
@@ -24,11 +24,13 @@ Verification gates before any commit:
 
 ## Where things live
 
-    app/layout.tsx              fonts, metadata, and the shared header, footer and popup
+    app/layout.tsx              fonts, metadata, and the shared header and footer
     app/page.tsx                homepage section order
     app/about/page.tsx          About page section order
     app/globals.css             colour, type and spacing tokens
-    content/homepage.ts         homepage copy, plus shared nav, footer and popup copy
+    content/homepage.ts         homepage copy, plus shared nav, footer and closing call to action
+    content/services.ts         /services copy
+    content/whoWeHelp.ts        /who-we-help copy
     content/about.ts            About page copy
     components/                 one component plus one module.css per section
     reference/                  Photoshop comps
@@ -38,8 +40,10 @@ wording.
 
 ## Shared furniture
 
-`app/layout.tsx` renders the header, footer and services popup around every
-page, so pages render only their `<main>`.
+`app/layout.tsx` renders the header and footer around every page, so pages
+render only their `<main>`. The navigation (`nav` in `content/homepage.ts`) is
+built to hold seven items in the header, pinned bar, footer and mobile menu.
+On a short screen the open mobile menu scrolls within itself.
 
 The header includes a pinned bar, parked above the viewport, that slides in
 once the page's hero watermark (`#hero-watermark`) scrolls out of view, and out
@@ -106,22 +110,7 @@ documented in `components/ProcessLayout.module.css`.
 
 ## Open decisions
 
-The services popup is not in the Photoshop comp. It is `AssessmentModal`,
-rendered once by `AssessmentModalProvider` in the root layout and opened from
-the `Pathway` navigation item (`ServicesNavButton`, in the header, pinned bar
-and footer) and the `About the assessment` button (`AssessmentCta`). It holds
-both services from `servicesPopup` in `content/homepage.ts`, stacked on mobile
-and in two columns on desktop. Each service has its own booking button at its
-foot; this replaced an earlier single shared button, at the studio's request.
-The close control is pinned to the top of the panel so it stays in view while
-the content scrolls. The booking buttons are not pinned: pinned buttons covered
-the second service's text on phones and overlapped content on short desktop
-screens. The inline homepage assessment block still differs from the popup in
-places; see `PLACEHOLDERS.md`.
+The services popup has been removed. All three services are on `/services`,
+and the `Pathway` navigation item links there.
 
 Two em dashes in the comp copy have been set as commas to match house style.
-
-The second primary call to action, the assessment lightbox trigger, has been
-removed from the header because the comp shows only one button there. It now
-sits beside the closing booking button at the foot of the page. Its permanent
-placement is still to be decided.

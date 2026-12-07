@@ -114,6 +114,20 @@
     margin-top: 2.45vw;
   }
 
+  /* The watermark is positioned, so it cannot size the band. A band with
+     little text is held tall enough to contain it, with the 2.8vw beneath it
+     that the Contact band already has. The home, About and Contact bands are
+     at least this tall already, so only shorter bands are affected. */
+  .hasWatermark {
+    min-height: calc(5.45vw + 19.5vw * 664 / 720 + 2.8vw + 1.9vw);
+    /* Any extra height goes below the text, not between its rows. */
+    align-content: start;
+  }
+
+  .hasWatermark.ruleAbove {
+    min-height: calc(5.45vw + 19.5vw * 664 / 720 + 2.8vw + 1.9vw + 1.85vw);
+  }
+
   /* Positioned rather than placed in the grid, so its height never stretches
      the rows between the headline and paragraphs. */
   .watermark {

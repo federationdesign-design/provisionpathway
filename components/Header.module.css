@@ -124,20 +124,6 @@
   color: var(--brand);
 }
 
-/* The Pathway item is a button. Strip the browser's button styling so it
-   renders exactly as the links around it. */
-.menuButton {
-  width: 100%;
-  margin: 0;
-  background: none;
-  border-top: 0;
-  border-right: 0;
-  border-left: 0;
-  border-radius: 0;
-  text-align: left;
-  appearance: none;
-}
-
 /* The navigation item for the page being viewed. */
 .menuLinkCurrent {
   color: var(--brand);
@@ -195,9 +181,17 @@
 /* Under prefers-reduced-motion the global rule in globals.css collapses this
    transition, so the bar appears in place without sliding. */
 
-/* While the bar is pinned, the one menu drops from beneath it instead of
-   opening in the header at the top of the page. */
 @media not all and (min-width: 1024px) {
+  /* Capped by Header.tsx to the space left below the menu, so a long menu on
+     a short screen scrolls rather than running off it. */
+  .menuOpen {
+    max-height: var(--menu-max-h, none);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  /* While the bar is pinned, the one menu drops from beneath it instead of
+     opening in the header at the top of the page. */
   .menuPinned {
     position: fixed;
     top: var(--pinned-bar-h);
@@ -257,6 +251,10 @@
     padding-top: 0;
   }
 
+  .pinnedLogoLink {
+    flex: 0 0 auto;
+  }
+
   .ctaRow {
     position: absolute;
     top: 6.7vw;
@@ -291,19 +289,18 @@
     display: flex;
     align-items: center;
     height: 3.85vw;
-    padding: 0 3.85vw;
+    /* The comp's 3.85vw was set for four items. Seven, on one line each, fit
+       beside the wordmark from 1024px up at 1.5vw. */
+    padding: 0 1.5vw;
     border-bottom: 0;
     font-size: var(--t-small);
     font-weight: 500;
     line-height: 1;
     text-transform: uppercase;
+    white-space: nowrap;
   }
 
   .menuList li:last-child .menuLink {
     padding-right: 0;
-  }
-
-  .menuButton {
-    width: auto;
   }
 }

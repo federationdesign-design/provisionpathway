@@ -24,11 +24,6 @@ export const aboutWhatWeDo = {
   imageAlt: 'A hand holding a pen over paperwork on a desk, beside a second person',
 };
 
-export const aboutClosing = {
-  headline:
-    'Book in a free 20-minute call with a member of our team to find out how The Provision Pathway can support you in your journey.',
-};
-
 export const aboutMeta = {
   title: 'About | The Provision Pathway',
   description: aboutIntro.paragraphs[0],

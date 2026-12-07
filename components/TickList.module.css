@@ -1,0 +1,47 @@
+/* Marker sizes follow the type they sit beside, so they scale with it. */
+.list {
+  --marker: 1.15em;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6em;
+}
+
+.item + .item {
+  margin-top: 0.55em;
+}
+
+/* Nudged down so the marker centres on the first line of text. */
+.tick,
+.number {
+  flex: 0 0 auto;
+  width: var(--marker);
+  height: var(--marker);
+  margin-top: 0.08em;
+}
+
+.tick {
+  color: var(--tick);
+}
+
+.number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--tick);
+  color: var(--paper);
+  font-size: 0.75em;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* The digit is set smaller than the text, and the marker's em sizes follow
+   it, so they are scaled back up to match the ticks. */
+.number {
+  width: calc(var(--marker) / 0.75);
+  height: calc(var(--marker) / 0.75);
+  margin-top: calc(0.08em / 0.75);
+}

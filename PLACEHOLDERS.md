@@ -5,32 +5,28 @@ input has not been supplied. Nothing here has been invented.
 
 ## Version 2: missing inputs
 
-From section 8 of the v2 brief. None of these has been supplied.
+From section 8 of the v2 brief. Unless marked resolved, none of these has
+been supplied.
 
-1. **ICO_REGISTRATION_NUMBER** The privacy policy now says the company is
-   registered with the ICO, as the client has since registered. The number is
-   still outstanding. So the page can go live, `content/legal.ts` uses a
-   temporary wording: "Our registration number is available on request." This
-   must be restored to show the number once the client supplies it.
-2. **MENTORING_LEAD_NAMING** (resolved) The business plan names the
+1. **MENTORING_LEAD_NAMING** (resolved) The business plan names the
    Mentoring Lead but describes every other team member by role alone. Decided:
    role only, no name, consistent with the SENCO and Operations Lead. The
    About page (`content/about.ts`) now says "Our Mentoring Lead leads Pathway
    Mentoring".
-3. **ADDRESS_WARWICK_VS_KENILWORTH** The privacy policy and terms of use give
+2. **ADDRESS_WARWICK_VS_KENILWORTH** The privacy policy and terms of use give
    the registered address as Flat 5, Railway Cuttings, Kenilworth, CV8 1LQ.
    The business plan gives a contact address of Flat 7, 1 New Street, Warwick
    CV34 4RX. These may legitimately differ, a registered office against a
    trading address, so neither has been changed. Confirm both. The Warwick
    address does not appear on the site.
-4. **TELEPHONE_PUBLISHED** The business plan gives a telephone number. The
+3. **TELEPHONE_PUBLISHED** The business plan gives a telephone number. The
    contact page shows none, by earlier instruction. Confirm whether it should
    be published.
-5. **V2_PHOTOGRAPHY** No photography has been supplied for the new pages.
-6. **CALENDLY_LINK_V2** The client is changing the Calendly event to 20
-   minutes. The site still uses `site.calendlyUrl`, whose slug is `30min`. If
-   the slug changes, supply the new link.
-7. **EMPLOYER_INSURANCE** The business plan describes insurance as under review
+4. **V2_PHOTOGRAPHY** No photography has been supplied for the new pages.
+5. **CALENDLY_LINK_V2** (resolved) The client replaced the Calendly event
+   with a 20-minute one. `site.calendlyUrl` is now
+   `https://calendly.com/theprovisionpathway-info/20min`.
+6. **EMPLOYER_INSURANCE** The business plan describes insurance as under review
    by a specialist before launch. Confirm the position before the employers
    page goes live.
 
@@ -39,26 +35,24 @@ From section 8 of the v2 brief. None of these has been supplied.
 Made while correcting the live site (v2 brief, section 3). Each follows the
 business plan; each is listed so the studio can check it.
 
-1. **SERVICES_INTERIM** Until the service pages exist, the three services are
-   described in two places: the homepage facts column beside the signposts
-   (`details`) and the services popup (`servicesPopup`), both rewritten from the
-   business plan with Pathway Mentoring first. The popup's title is now "Our
-   services" and it opens with the free 20-minute call. The popup is due to be
-   removed under section 4 of the brief.
+1. **SERVICES_INTERIM** (resolved) The services popup has been removed with
+   its components. All three services now live on the one `/services` page
+   (`content/services.ts`), by instruction one page rather than four, and the
+   Pathway navigation item links there. The homepage facts column beside the
+   signposts (`details`) still summarises them.
 2. **DELIVERY_MODE** The earlier instruction that all meetings and sessions
    are delivered online no longer holds: the business plan describes every
    service as one to one and face to face, and the brief describes Pathway
    Mentoring as face to face. The old online wording has been removed with the
    old assessment copy.
 3. **ASSESSMENT_EXTRA_MEETINGS** The plan's "Extra meetings are charged
-   separately." is left out of the popup, because no reference to charges may
-   appear on the site.
+   separately." is left out of `/services`, because no reference to charges
+   may appear on the site.
 4. **ABOUT_TEAM_DETAIL** The plan describes the Mentoring Lead and SENCO as
    freelance and the Operations Lead as voluntary. Those details are left off
    the About page, as they speak to the company's size and costs.
-5. **ABOUT_THE_ASSESSMENT_LABEL** The button that opens the popup is still
-   labelled "About the assessment", although the popup now holds all three
-   services. It goes when the popup is removed.
+5. **ABOUT_THE_ASSESSMENT_LABEL** (resolved) Removed with the popup. The
+   homepage's closing row now carries only the booking button.
 6. **FREE_CALL_WORDING** The entry point is now called the free 20-minute call
    in the legal pages (which said "consultation"), on the About page (which
    said "free 20 minute call") and in the homepage band's desktop quick links,
@@ -71,6 +65,28 @@ business plan; each is listed so the studio can check it.
    do we do?" section, which describes assessments only; and the personas,
    written for the earlier parent audience. One persona's son is called Ben,
    the director's name.
+8. **SERVICES_PAGE_CHARGES** On `/services`, the coaching "If it's not
+   working" note drops the plan's "at no extra cost" and its closing sentence,
+   "If they later want to return to Pathway Destination Coaching, standard
+   charges apply.", as no reference to charges may appear. The coaching
+   "For Employers" panel is left for the deferred employers page.
+9. **SERVICES_OMITTED** Also left off `/services`: the Mentoring Lead's name
+   in the mentoring subtitle (role only, as MENTORING_LEAD_NAMING), and the
+   plan's "Early Demand" paragraph, which speaks of the service before launch.
+10. **MENTORING_WHO_ITS_FOR_TWICE** The plan's mentoring "Who It's For" list
+   appears both in the mentoring section of `/services`, which follows the
+   plan's structure, and on `/who-we-help`. Confirm both are wanted.
+11. **ALFIE_PROFILE_FRAMING** The young person profile on `/who-we-help` is
+   transcribed as the plan gives it, with its "not a real person" label. It
+   says Alfie "isn't interested in work or study", and his goals open "None
+   yet: not interested in work or study". Section 2 of the v2 brief asks that
+   the audience is not described as not wanting to work. This is client copy,
+   so it has not been reworded. Confirm it stands.
+12. **NAV_SPACING_SEVEN_ITEMS** The navigation is built to carry seven items.
+   The desktop header's item padding is reduced from the comp's 3.85vw to
+   1.5vw and labels no longer wrap; the footer's gap is reduced from 7.2vw to
+   2.4vw, and below about 1250px the footer row wraps to two lines. Items are
+   added to `nav` only as their pages exist, so it currently holds five.
 
 ## Assets
 
@@ -202,7 +218,8 @@ response times. Review them.
 
 **HOMEPAGE_ASSESSMENT_DETAIL_VS_POPUP** (superseded)
 The old assessment copy in the homepage block and the popup has been replaced
-from the business plan. See SERVICES_INTERIM above.
+from the business plan, and the popup has since been removed. See
+SERVICES_INTERIM above.
 
 **ONLINE_DELIVERY_WORDING** (superseded)
 The online wording was removed with the old assessment copy. See DELIVERY_MODE

@@ -2,7 +2,7 @@
 
 export const site = {
   name: 'The Provision Pathway',
-  calendlyUrl: 'https://calendly.com/theprovisionpathway-info/30min',
+  calendlyUrl: 'https://calendly.com/theprovisionpathway-info/20min',
   // Brand green, without the hash, as Calendly expects.
   calendlyPrimaryColor: '97a97c',
   gaMeasurementId: 'G-MMW4789DRX',
@@ -12,15 +12,25 @@ export const site = {
 // page; without JavaScript, or if the widget cannot load, it opens in a new tab.
 export const bookingUrl = `${site.calendlyUrl}?primary_color=${site.calendlyPrimaryColor}`;
 
-// A nav item either links somewhere or opens the services popup.
-export type NavItem = { label: string; href: string } | { label: string; opens: 'services' };
+export type NavItem = { label: string; href: string };
 
+// Shared by the header, the pinned bar and the footer. Pages are added here as
+// they are built, so no item ever leads to a missing route. Order once every
+// page exists: Home, Who we help, Our approach, Pathway, Our impact, About,
+// Contact.
 export const nav: NavItem[] = [
   { label: 'Home', href: '/' },
+  { label: 'Who we help', href: '/who-we-help' },
+  { label: 'Pathway', href: '/services' },
   { label: 'About', href: '/about' },
-  { label: 'Pathway', opens: 'services' },
   { label: 'Contact', href: '/contact' },
 ];
+
+// The closing call to action, above the footer, on every inner page.
+export const closingCta = {
+  headline:
+    'Book in a free 20-minute call with a member of our team to find out how The Provision Pathway can support you in your journey.',
+};
 
 export const intro = {
   eyebrow: 'Provision Pathway is a SEND consultancy based in Warwickshire',
@@ -143,102 +153,6 @@ export const details = {
   },
 };
 
-// The services popup, opened from the Pathway nav item and the About the
-// assessment button. Rewritten from the business plan for the three current
-// services, lead service first, with no prices (v2 brief, sections 3 and 5).
-// Due to be removed when the service pages are built (v2 brief, section 4).
-export const servicesPopup = {
-  title: 'Our services',
-  intro:
-    'Every young person starts with a free, no-obligation 20-minute call with them and their family. If we\u2019re not the right fit, we\u2019ll help point them towards support that is.',
-  services: [
-    {
-      id: 'mentoring',
-      name: 'Pathway Mentoring',
-      facts: [
-        {
-          label: 'The aim:',
-          body: 'Pathway Mentoring re-engages young people who have become disconnected from education, their community or themselves. Through personal, practical experiences, we break down barriers, build confidence and help young people see their own potential, whatever their background.',
-        },
-        {
-          label: 'How it works:',
-          body: 'Outreach mentoring: every session is face to face, lasts 3 hours and is built around the young person, in the community, at sports facilities or community centres. One to three sessions a week, with at least 12 weeks before a formal review of progress and next steps. Longer-term support is available.',
-        },
-      ],
-      list: {
-        label: 'What we do',
-        ordered: false,
-        items: [
-          'Life skills, cooking and budgeting',
-          'Education support: practical English and maths',
-          'Sport and physical activity',
-          'Community projects and volunteering',
-          'Confidence and self-esteem',
-          'Managing emotions and communication',
-          'Employability and preparing for adulthood',
-          'Returning to education',
-          'Staying safe from exploitation and crime',
-        ],
-      },
-    },
-    {
-      id: 'coaching',
-      name: 'Pathway Destination Coaching',
-      facts: [
-        {
-          label: 'The aim:',
-          body: 'Employers want experience, but young people can\u2019t get experience without a job. Pathway Destination Coaching breaks that cycle with real, valuable work experience in local workplaces, and a coach who goes with them.',
-        },
-        {
-          label: 'How it works:',
-          body: '8 weekly sessions of 2 to 3 hours (up to 24 hours in total). Each young person gets a bespoke plan built around their interests. Placements start low-pressure and build up as their comfort grows.',
-        },
-      ],
-      list: {
-        label: 'The journey',
-        ordered: true,
-        items: [
-          'Plan. We learn the young person\u2019s interests and strengths and build a bespoke plan.',
-          'Match. We arrange diverse placements that are truly valuable to them, not just whatever is easiest to find.',
-          'Prepare. What to expect, what to wear, what to ask.',
-          'Go together. The coach goes with them, then steps back as their independence grows.',
-          'Review. A midway check on how it\u2019s going.',
-          'Next step. We help them choose an area to pursue and get into it.',
-        ],
-      },
-    },
-    {
-      id: 'assessment',
-      name: 'Pathway Assessment',
-      facts: [
-        {
-          label: 'The aim:',
-          body: 'To help each young person find an education or training setting where they can thrive. Too many young people end up in the wrong place, and it costs them time, confidence and momentum.',
-        },
-        {
-          label: 'How it works:',
-          body: 'A structured look at the young person\u2019s interests, strengths and barriers, built on our post-16 assessment framework. It ends with a clear written report setting out realistic next steps. Includes a consultation, a review of existing reports, one assessment session, SENCO input and the report.',
-        },
-        {
-          // Unlabelled: the disclaimer stands on its own (v2 brief, section 6).
-          body: 'This is an educational pathway assessment. It is not a diagnostic, psychological or Educational Psychologist assessment.',
-        },
-      ],
-      list: {
-        label: 'What it covers',
-        ordered: false,
-        items: [
-          'Interests, strengths and what motivates them',
-          'Barriers to learning, including SEND and SEMH needs',
-          'What kind of setting suits them best',
-          'Realistic options: college, training, apprenticeships or work',
-          'The support they will need to succeed there',
-        ],
-      },
-    },
-  ],
-};
-
 export const obstacles = {
   headline: 'The biggest obstacles are often not a lack of effort, but a system that can feel fragmented, slow and difficult to navigate.',
   body: [
@@ -259,5 +173,4 @@ export const footer = {
 
 export const cta = {
   book: 'Book Online Meeting',
-  assessment: 'About the assessment',
 };

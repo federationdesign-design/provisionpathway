@@ -1,7 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Plus_Jakarta_Sans } from 'next/font/google';
 import Analytics from '../components/Analytics';
-import AssessmentModalProvider from '../components/AssessmentModalProvider';
 import CalendlyBooking from '../components/CalendlyBooking';
 import CookieBanner from '../components/CookieBanner';
 import CookieConsentProvider from '../components/CookieConsentProvider';
@@ -46,16 +45,13 @@ export default function RootLayout({
     <html lang="en-GB" className={jakarta.variable}>
       <body>
         {/* Shared by every page: the cookie banner, header with the pinned
-            mobile bar, footer, and the one assessment lightbox. Pages render
-            only their <main>. Analytics and Calendly read the visitor's cookie
+            bar, and footer. Pages render only their <main>. Analytics and Calendly read the visitor's cookie
             decision and load nothing without consent. */}
         <CookieConsentProvider>
           <CookieBanner />
-          <AssessmentModalProvider>
-            <Header />
-            {children}
-            <Footer />
-          </AssessmentModalProvider>
+          <Header />
+          {children}
+          <Footer />
           <CalendlyBooking />
           <Analytics />
         </CookieConsentProvider>

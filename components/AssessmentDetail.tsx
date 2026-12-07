@@ -1,7 +1,6 @@
 import { signposts, details, obstacles } from '../content/homepage';
 import { CareIcon, PeopleIcon, ArrowIcon, TickIcon } from './Icons';
 import BookButton from './BookButton';
-import AssessmentCta from './AssessmentCta';
 import styles from './AssessmentDetail.module.css';
 
 const icons = {
@@ -65,7 +64,6 @@ export default function AssessmentDetail() {
         </div>
 
         <div className={styles.closingCta}>
-          <AssessmentCta />
           <BookButton />
         </div>
       </div>

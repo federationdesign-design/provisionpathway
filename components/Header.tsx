@@ -6,7 +6,6 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import { nav } from '../content/homepage';
 import BookButton from './BookButton';
-import ServicesNavButton from './ServicesNavButton';
 import styles from './Header.module.css';
 
 // The hero watermark in Opening carries this id. The pinned bar shows once it
@@ -49,17 +48,6 @@ function NavItems({ pathname, onNavigate }: { pathname: string; onNavigate?: () 
   return (
     <>
       {nav.map((item) => {
-        if (!('href' in item)) {
-          return (
-            <li key={item.label}>
-              <ServicesNavButton
-                className={`${styles.menuLink} ${styles.menuButton}`}
-                label={item.label}
-                onOpen={onNavigate}
-              />
-            </li>
-          );
-        }
         const current = item.href === pathname;
         return (
           <li key={item.label}>
@@ -84,6 +72,7 @@ export default function Header() {
   const [desktop, setDesktop] = useState(false);
   const barRef = useRef<HTMLDivElement>(null);
   const staticBarRef = useRef<HTMLDivElement>(null);
+  const menuRef = useRef<HTMLElement>(null);
   const pathname = usePathname();
   const toggle = () => setOpen((v) => !v);
   const close = () => setOpen(false);
@@ -92,6 +81,25 @@ export default function Header() {
     document.body.classList.toggle('isLocked', open);
     return () => document.body.classList.remove('isLocked');
   }, [open]);
+
+  // The page is locked while the menu is open, so on a short screen, such as
+  // a phone held sideways, the menu scrolls within itself instead. Its height
+  // is capped at the space between its top and the foot of the viewport.
+  useEffect(() => {
+    const menu = menuRef.current;
+    if (!open || !menu) return;
+    const fit = () =>
+      menu.style.setProperty(
+        '--menu-max-h',
+        `${window.innerHeight - menu.getBoundingClientRect().top}px`
+      );
+    fit();
+    window.addEventListener('resize', fit);
+    return () => {
+      window.removeEventListener('resize', fit);
+      menu.style.removeProperty('--menu-max-h');
+    };
+  }, [open, pinned]);
 
   useEffect(() => {
     if (!open) return;
@@ -196,6 +204,7 @@ export default function Header() {
       </div>
 
       <nav
+        ref={menuRef}
         id="primary-menu"
         className={`${styles.menu} ${open ? styles.menuOpen : ''} ${pinned ? styles.menuPinned : ''}`}
         aria-label="Primary"

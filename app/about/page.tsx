@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import Band from '../../components/Band';
 import ImageText from '../../components/ImageText';
 import ClosingCta from '../../components/ClosingCta';
-import { aboutIntro, aboutWhatWeDo, aboutClosing, aboutMeta } from '../../content/about';
+import { aboutIntro, aboutWhatWeDo, aboutMeta } from '../../content/about';
+import { closingCta } from '../../content/homepage';
 
 export const metadata: Metadata = {
   title: aboutMeta.title,
@@ -25,7 +26,7 @@ export default function AboutPage() {
         image={aboutWhatWeDo.image}
         imageAlt={aboutWhatWeDo.imageAlt}
       />
-      <ClosingCta headline={aboutClosing.headline} />
+      <ClosingCta headline={closingCta.headline} />
     </main>
   );
 }

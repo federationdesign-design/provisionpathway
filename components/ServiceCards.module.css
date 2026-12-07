@@ -1,0 +1,91 @@
+.section {
+  padding: var(--stack-l) var(--gutter);
+  background: var(--brand-tint);
+}
+
+.heading {
+  font-size: var(--t-h3);
+  line-height: 1.14;
+}
+
+.cards {
+  display: grid;
+  gap: var(--stack-m);
+  margin-top: var(--stack-m);
+}
+
+/* Each card is a column, so its link can sit at its foot. */
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--stack-m);
+  background: var(--paper);
+  border-radius: var(--radius-card);
+}
+
+.number {
+  color: var(--brand);
+  font-size: var(--t-h2);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.name {
+  margin-top: var(--stack-s);
+  font-size: var(--t-lead);
+  line-height: 1.14;
+}
+
+.summary {
+  margin-top: var(--stack-s);
+  font-size: var(--t-small);
+  line-height: 1.3;
+}
+
+/* margin-top: auto keeps the links level across a row of cards. */
+.link {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: var(--stack-m);
+  font-size: var(--t-small);
+  font-weight: 700;
+}
+
+.link:hover {
+  color: var(--brand);
+}
+
+.linkHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.arrow {
+  width: 1.2em;
+  height: 1.2em;
+}
+
+/* Desktop: the three cards side by side. */
+@media (min-width: 1024px) {
+  .section {
+    padding: 3.775vw var(--gutter);
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2vw;
+    margin-top: 1.5vw;
+  }
+
+  .card {
+    padding: 2vw;
+  }
+}

@@ -122,7 +122,7 @@ export const privacyPolicy: LegalPageContent = {
       blocks: [
         draftNotice,
         `${company} (company number ${companyNumber}) is the data controller for the personal information collected through this website. Our registered address is ${address}. Our data protection contact is ${dpContact}, who you can reach at ${emailLink}.`,
-        'We are registered with the Information Commissioner’s Office (ICO). Our registration number is [PLACEHOLDER: ICO registration number].',
+        'We are registered with the Information Commissioner’s Office (ICO). Our registration number is available on request.',
         'This policy explains what personal data we collect through this website, why we collect it, how we use it, and your rights under UK GDPR and the Data Protection Act 2018.',
       ],
     },
@@ -175,11 +175,11 @@ export const privacyPolicy: LegalPageContent = {
           list: [
             'Vercel hosts the website. It processes technical information such as IP addresses to deliver pages, and passes contact form submissions on to be emailed to us without storing them.',
             'Resend sends contact form submissions to our inbox. It receives the contents of your enquiry.',
-            'Calendly handles bookings for the free 20-minute call. It receives the details you enter when you book. If you have accepted cookies, it also sets cookies when the booking window opens on this website.',
+            'Calendly handles bookings for the free 20-minute call. It receives the name and email address you enter when you book. If you have accepted cookies, it also sets cookies when the booking window opens on this website.',
             'Google Analytics 4 measures how the website is used. It receives usage and device information, and only if you have accepted cookies.',
           ],
         },
-        'These providers may process data outside the UK. [PLACEHOLDER: safeguards for international transfers, to be confirmed]',
+        'Some personal data is processed in the United States by Calendly, Google, Resend and Vercel. Each provider relies on the safeguards set out in its own data processing terms, such as the UK Extension to the EU-US Data Privacy Framework or the UK International Data Transfer Addendum. Calendly receives only the name and email address entered when booking.',
         'We do not sell your personal data to anyone.',
       ],
     },
@@ -242,7 +242,7 @@ export const termsOfUse: LegalPageContent = {
       blocks: [
         draftNotice,
         `These terms apply to your use of this website, which is run by ${company}, company number ${companyNumber}, registered address ${address} (${emailLink}). By using the website, you agree to these terms.`,
-        'These terms cover the website only. [PLACEHOLDER: whether separate terms apply to mentoring, coaching and assessments, and where to find them]',
+        'These terms cover the website only. No separate terms apply to our mentoring, coaching or assessment services.',
       ],
     },
     {

@@ -9,14 +9,14 @@ From section 8 of the v2 brief. None of these has been supplied.
 
 1. **ICO_REGISTRATION_NUMBER** The privacy policy now says the company is
    registered with the ICO, as the client has since registered. The number is
-   a highlighted `[PLACEHOLDER: ICO registration number]` token in
-   `content/legal.ts`.
-2. **MENTORING_LEAD_NAMING** The business plan names the Mentoring Lead,
-   Jordan Scobbie, but describes every other team member by role alone. The
-   About page describes the team by role, with a highlighted placeholder where
-   the Mentoring Lead's name would go (`content/about.ts`). Decide whether the
-   Mentoring Lead is named, and if so whether the SENCO and Operations Lead are
-   too.
+   still outstanding. So the page can go live, `content/legal.ts` uses a
+   temporary wording: "Our registration number is available on request." This
+   must be restored to show the number once the client supplies it.
+2. **MENTORING_LEAD_NAMING** (resolved) The business plan names the
+   Mentoring Lead but describes every other team member by role alone. Decided:
+   role only, no name, consistent with the SENCO and Operations Lead. The
+   About page (`content/about.ts`) now says "Our Mentoring Lead leads Pathway
+   Mentoring".
 3. **ADDRESS_WARWICK_VS_KENILWORTH** The privacy policy and terms of use give
    the registered address as Flat 5, Railway Cuttings, Kenilworth, CV8 1LQ.
    The business plan gives a contact address of Flat 7, 1 New Street, Warwick
@@ -154,10 +154,19 @@ highlighted token on the page:
    health information, which is special category data. The privacy policy
    needs the condition relied on to process it. This is the point most in need
    of qualified advice.
-3. **INTERNATIONAL_TRANSFERS** Vercel, Resend, Calendly and Google may process
-   data outside the UK. The safeguards relied on are not stated.
-4. **SERVICE_TERMS** Whether separate terms apply to the paid mentoring,
-   coaching and assessment services. The terms of use cover the website only.
+
+**Resolved gaps in the legal pages.**
+
+1. **INTERNATIONAL_TRANSFERS** (resolved) The privacy policy now says Calendly,
+   Google, Resend and Vercel process some data in the United States, and that
+   each relies on the safeguards in its own data processing terms, such as the
+   UK Extension to the EU-US Data Privacy Framework or the UK International
+   Data Transfer Addendum. By instruction, no specific mechanism is claimed for
+   any individual provider. It also says Calendly receives only the name and
+   email address entered when booking.
+2. **SERVICE_TERMS** (resolved) The terms of use now say they cover the website
+   only and that no separate terms apply to the mentoring, coaching or
+   assessment services.
 
 **Legal bases chosen for review.** The privacy policy states consent for
 replying to enquiries (the form's checkbox) and for analytics, steps before a

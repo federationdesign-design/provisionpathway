@@ -9,8 +9,8 @@ import styles from './AssessmentModal.module.css';
 // The services popup. One instance, rendered by AssessmentModalProvider and
 // opened from the Pathway nav item and the About the assessment button. All
 // copy comes from `servicesPopup` in the content layer. The services stack on
-// mobile and sit side by side from the desktop breakpoint, each with its own
-// booking button at its foot.
+// mobile and sit side by side from the desktop breakpoint, one column per
+// service, each with its own booking button at its foot.
 export default function AssessmentModal({
   open,
   onClose,
@@ -85,6 +85,8 @@ export default function AssessmentModal({
           {servicesPopup.title}
         </h2>
 
+        <p className={styles.intro}>{servicesPopup.intro}</p>
+
         <div className={styles.services}>
           {servicesPopup.services.map((service) => {
             const List = service.list.ordered ? 'ol' : 'ul';
@@ -99,8 +101,13 @@ export default function AssessmentModal({
                 </h3>
 
                 {service.facts.map((fact) => (
-                  <p className={styles.block} key={fact.label}>
-                    <strong className={styles.label}>{fact.label}</strong> {fact.body}
+                  <p className={styles.block} key={fact.body.slice(0, 24)}>
+                    {'label' in fact && (
+                      <>
+                        <strong className={styles.label}>{fact.label}</strong>{' '}
+                      </>
+                    )}
+                    {fact.body}
                   </p>
                 ))}
 

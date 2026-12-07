@@ -3,6 +3,75 @@
 Everything below is either stubbed in the build or not rendered because the
 input has not been supplied. Nothing here has been invented.
 
+## Version 2: missing inputs
+
+From section 8 of the v2 brief. None of these has been supplied.
+
+1. **ICO_REGISTRATION_NUMBER** The privacy policy now says the company is
+   registered with the ICO, as the client has since registered. The number is
+   a highlighted `[PLACEHOLDER: ICO registration number]` token in
+   `content/legal.ts`.
+2. **MENTORING_LEAD_NAMING** The business plan names the Mentoring Lead,
+   Jordan Scobbie, but describes every other team member by role alone. The
+   About page describes the team by role, with a highlighted placeholder where
+   the Mentoring Lead's name would go (`content/about.ts`). Decide whether the
+   Mentoring Lead is named, and if so whether the SENCO and Operations Lead are
+   too.
+3. **ADDRESS_WARWICK_VS_KENILWORTH** The privacy policy and terms of use give
+   the registered address as Flat 5, Railway Cuttings, Kenilworth, CV8 1LQ.
+   The business plan gives a contact address of Flat 7, 1 New Street, Warwick
+   CV34 4RX. These may legitimately differ, a registered office against a
+   trading address, so neither has been changed. Confirm both. The Warwick
+   address does not appear on the site.
+4. **TELEPHONE_PUBLISHED** The business plan gives a telephone number. The
+   contact page shows none, by earlier instruction. Confirm whether it should
+   be published.
+5. **V2_PHOTOGRAPHY** No photography has been supplied for the new pages.
+6. **CALENDLY_LINK_V2** The client is changing the Calendly event to 20
+   minutes. The site still uses `site.calendlyUrl`, whose slug is `30min`. If
+   the slug changes, supply the new link.
+7. **EMPLOYER_INSURANCE** The business plan describes insurance as under review
+   by a specialist before launch. Confirm the position before the employers
+   page goes live.
+
+## Version 2: corrections, decisions to confirm
+
+Made while correcting the live site (v2 brief, section 3). Each follows the
+business plan; each is listed so the studio can check it.
+
+1. **SERVICES_INTERIM** Until the service pages exist, the three services are
+   described in two places: the homepage facts column beside the signposts
+   (`details`) and the services popup (`servicesPopup`), both rewritten from the
+   business plan with Pathway Mentoring first. The popup's title is now "Our
+   services" and it opens with the free 20-minute call. The popup is due to be
+   removed under section 4 of the brief.
+2. **DELIVERY_MODE** The earlier instruction that all meetings and sessions
+   are delivered online no longer holds: the business plan describes every
+   service as one to one and face to face, and the brief describes Pathway
+   Mentoring as face to face. The old online wording has been removed with the
+   old assessment copy.
+3. **ASSESSMENT_EXTRA_MEETINGS** The plan's "Extra meetings are charged
+   separately." is left out of the popup, because no reference to charges may
+   appear on the site.
+4. **ABOUT_TEAM_DETAIL** The plan describes the Mentoring Lead and SENCO as
+   freelance and the Operations Lead as voluntary. Those details are left off
+   the About page, as they speak to the company's size and costs.
+5. **ABOUT_THE_ASSESSMENT_LABEL** The button that opens the popup is still
+   labelled "About the assessment", although the popup now holds all three
+   services. It goes when the popup is removed.
+6. **FREE_CALL_WORDING** The entry point is now called the free 20-minute call
+   in the legal pages (which said "consultation"), on the About page (which
+   said "free 20 minute call") and in the homepage band's desktop quick links,
+   where "Request Consultation" is now "Free 20-Minute Call". That quick link
+   still points at `#contact`, the footer.
+7. **NOT_YET_REFRAMED** Left for the page content work (section 6) rather than
+   corrected now, as they are not factually wrong in the way section 3
+   describes: the homepage opening paragraph and the site metadata, which still
+   describe an observation-based assessment consultancy; the About page "What
+   do we do?" section, which describes assessments only; and the personas,
+   written for the earlier parent audience. One persona's son is called Ben,
+   the director's name.
+
 ## Assets
 
 **BAND_WATERMARK_TWO_TONE**
@@ -87,8 +156,8 @@ highlighted token on the page:
    of qualified advice.
 3. **INTERNATIONAL_TRANSFERS** Vercel, Resend, Calendly and Google may process
    data outside the UK. The safeguards relied on are not stated.
-4. **SERVICE_TERMS** Whether separate terms apply to the paid assessment and
-   coaching services. The terms of use cover the website only.
+4. **SERVICE_TERMS** Whether separate terms apply to the paid mentoring,
+   coaching and assessment services. The terms of use cover the website only.
 
 **Legal bases chosen for review.** The privacy policy states consent for
 replying to enquiries (the form's checkbox) and for analytics, steps before a
@@ -122,34 +191,13 @@ response times. Review them.
 
 ## Copy conflicts to raise
 
-**HOMEPAGE_ASSESSMENT_DETAIL_VS_POPUP** (unresolved)
-All meetings and sessions are now described as delivered online in both the
-homepage assessment block (`details`, rendered by `AssessmentDetail`) and the
-popup (`services`), so they agree on location and format. They still differ on
-the following, and this is unresolved:
+**HOMEPAGE_ASSESSMENT_DETAIL_VS_POPUP** (superseded)
+The old assessment copy in the homepage block and the popup has been replaced
+from the business plan. See SERVICES_INTERIM above.
 
-1. **Inclusions count.** The homepage lists four items, with "Not just verbal
-   advice." as its own line. The popup lists three, folds "not just verbal
-   advice" into the action plan line, and leads with "The assessment itself and
-   the written report."
-2. **Debrief timing.** The popup says the debrief is "delivered within 1 to 2
-   weeks of the report being sent". The homepage gives no timing.
-3. **Purpose paragraph.** Present in the popup only.
-
-Pricing agrees.
-
-**ONLINE_DELIVERY_WORDING**
-Removing the in person references left three wording points for the studio:
-
-1. The homepage Location line had no verb once "delivered in person" was
-   removed, so it now reads "delivered online", taken from the instruction that
-   all meetings and sessions are delivered online. The popup's Location line
-   says "virtually". The two could use the same word.
-2. The popup's "(dependant on personal circumstances)" originally qualified the
-   choice between in person and virtual delivery. With that choice gone it no
-   longer has anything to qualify.
-3. The homepage Format line still says the debrief is remote "as standard",
-   which implies an alternative now that in person has been removed.
+**ONLINE_DELIVERY_WORDING** (superseded)
+The online wording was removed with the old assessment copy. See DELIVERY_MODE
+above.
 
 ## Contact form decisions to confirm
 
@@ -175,8 +223,9 @@ Removing the in person references left three wording points for the studio:
    was supplied for one.
 6. **Resend without the SDK.** The route handler calls Resend's REST API with
    `fetch`, so no new dependency was added.
-7. **Request Consultation quick link.** The homepage band's desktop quick links
-   still point "Request Consultation" at `#contact`, the footer. It may belong on
+7. **Free 20-Minute Call quick link.** The homepage band's desktop quick links
+   still point "Free 20-Minute Call" (formerly "Request Consultation") at
+   `#contact`, the footer. It may belong on
    `/contact` or on the booking popup. "Contact us" now points at `/contact`.
 
 **CONTACT_LIVE_SEND_UNVERIFIED**

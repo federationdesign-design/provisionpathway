@@ -70,7 +70,7 @@ export const goal = {
     { label: 'Our Goals', href: '#about' },
     { label: 'Assessment & Report', href: '#assessment' },
     { label: 'Helping Families', href: '#pathway' },
-    { label: 'Request Consultation', href: '#contact' },
+    { label: 'Free 20-Minute Call', href: '#contact' },
     { label: 'Contact us', href: '/contact' },
   ],
 };
@@ -117,83 +117,122 @@ export const signposts = [
   { label: 'Next steps', icon: 'arrow' as const, active: true },
 ];
 
+// The facts column beside the signposts. Prices removed on instruction (v2
+// brief, section 5); service descriptions taken from the business plan.
 export const details = {
-  price: {
-    label: 'Pricing: \u00a3300',
-    body: 'the debrief is included in this price, not an extra cost.',
-  },
-  location: {
-    label: 'Location:',
-    body: 'The assessment itself is delivered online, for families in the Warwickshire area.',
-  },
-  included: {
-    label: 'What\u2019s included:',
+  services: {
+    label: 'Our services:',
     items: [
-      'The written assessment report.',
-      'A report debrief session (30\u201345 minutes)',
-      'A one-page action plan with clearly written next steps',
-      'Not just verbal advice.',
+      {
+        name: 'Pathway Mentoring.',
+        body: 'Outreach mentoring: one-to-one, face-to-face support that helps young people reconnect with education, their community and themselves.',
+      },
+      {
+        name: 'Pathway Destination Coaching.',
+        body: '8 weekly sessions of bespoke, low-pressure work experience, 2 to 3 hours each. A coach goes with the young person into real local workplaces, helps them build their CV, and steps back as their confidence grows.',
+      },
+      {
+        name: 'Pathway Assessment.',
+        body: 'A structured look at the young person\u2019s interests, strengths and barriers, with a clear written plan the young person helps to shape. This is an educational assessment, not a diagnostic one.',
+      },
     ],
   },
-  format: {
-    label: 'Format:',
-    body: 'The debrief is delivered remotely via video call as standard.',
+  start: {
+    label: 'Getting started:',
+    body: 'Every young person starts with a free, no-obligation 20-minute call with them and their family. If we\u2019re not the right fit, we\u2019ll help point them towards support that is.',
   },
 };
 
 // The services popup, opened from the Pathway nav item and the About the
-// assessment button. Entered as supplied, then corrected on instruction so
-// that every meeting and session is described as delivered online.
+// assessment button. Rewritten from the business plan for the three current
+// services, lead service first, with no prices (v2 brief, sections 3 and 5).
+// Due to be removed when the service pages are built (v2 brief, section 4).
 export const servicesPopup = {
-  title: 'About the assessment',
+  title: 'Our services',
+  intro:
+    'Every young person starts with a free, no-obligation 20-minute call with them and their family. If we\u2019re not the right fit, we\u2019ll help point them towards support that is.',
   services: [
     {
-      id: 'assessment',
-      name: 'Pathway Assessment',
+      id: 'mentoring',
+      name: 'Pathway Mentoring',
       facts: [
         {
-          label: 'Purpose:',
-          body: 'An independent, structured assessment of a child\u2019s needs, strengths, and learning style. Written up as a clear report the family can actually use, with a follow-up debrief included as standard.',
+          label: 'The aim:',
+          body: 'Pathway Mentoring re-engages young people who have become disconnected from education, their community or themselves. Through personal, practical experiences, we break down barriers, build confidence and help young people see their own potential, whatever their background.',
         },
         {
-          label: 'Pricing:',
-          body: '\u00a3300 (the debrief is included in this price, not an extra cost)',
-        },
-        {
-          label: 'Location:',
-          body: 'The assessment itself is delivered virtually (dependant on personal circumstances), for families in the Warwickshire area. The debrief afterwards is remote.',
+          label: 'How it works:',
+          body: 'Outreach mentoring: every session is face to face, lasts 3 hours and is built around the young person, in the community, at sports facilities or community centres. One to three sessions a week, with at least 12 weeks before a formal review of progress and next steps. Longer-term support is available.',
         },
       ],
       list: {
-        label: 'What\u2019s included',
+        label: 'What we do',
         ordered: false,
         items: [
-          'The assessment itself and the written report.',
-          'A report debrief session (30 to 45 minutes), delivered within 1 to 2 weeks of the report being sent.',
-          'A one-page written action plan with clear next steps, not just verbal advice.',
+          'Life skills, cooking and budgeting',
+          'Education support: practical English and maths',
+          'Sport and physical activity',
+          'Community projects and volunteering',
+          'Confidence and self-esteem',
+          'Managing emotions and communication',
+          'Employability and preparing for adulthood',
+          'Returning to education',
+          'Staying safe from exploitation and crime',
         ],
       },
     },
     {
       id: 'coaching',
-      name: 'Post-16 / Year 11 Destination Coaching',
+      name: 'Pathway Destination Coaching',
       facts: [
         {
-          label: 'Purpose:',
-          body: 'Supporting Post 16 students, particularly those who are NEET or at risk of becoming NEET, to explore their options and plan a realistic next step in education, training, or work.',
+          label: 'The aim:',
+          body: 'Employers want experience, but young people can\u2019t get experience without a job. Pathway Destination Coaching breaks that cycle with real, valuable work experience in local workplaces, and a coach who goes with them.',
         },
         {
-          label: 'Pricing:',
-          body: '2-session package \u00a3220 (each session is 60 minutes)',
+          label: 'How it works:',
+          body: '8 weekly sessions of 2 to 3 hours (up to 24 hours in total). Each young person gets a bespoke plan built around their interests. Placements start low-pressure and build up as their comfort grows.',
         },
       ],
       list: {
-        label: 'Session structure',
+        label: 'The journey',
         ordered: true,
         items: [
-          'Explore: understand the young person\u2019s interests, strengths, and options.',
-          'Map: lay out realistic pathways, further education, training, apprenticeships, or work.',
-          'Apply: practical support with applications and next steps.',
+          'Plan. We learn the young person\u2019s interests and strengths and build a bespoke plan.',
+          'Match. We arrange diverse placements that are truly valuable to them, not just whatever is easiest to find.',
+          'Prepare. What to expect, what to wear, what to ask.',
+          'Go together. The coach goes with them, then steps back as their independence grows.',
+          'Review. A midway check on how it\u2019s going.',
+          'Next step. We help them choose an area to pursue and get into it.',
+        ],
+      },
+    },
+    {
+      id: 'assessment',
+      name: 'Pathway Assessment',
+      facts: [
+        {
+          label: 'The aim:',
+          body: 'To help each young person find an education or training setting where they can thrive. Too many young people end up in the wrong place, and it costs them time, confidence and momentum.',
+        },
+        {
+          label: 'How it works:',
+          body: 'A structured look at the young person\u2019s interests, strengths and barriers, built on our post-16 assessment framework. It ends with a clear written report setting out realistic next steps. Includes a consultation, a review of existing reports, one assessment session, SENCO input and the report.',
+        },
+        {
+          // Unlabelled: the disclaimer stands on its own (v2 brief, section 6).
+          body: 'This is an educational pathway assessment. It is not a diagnostic, psychological or Educational Psychologist assessment.',
+        },
+      ],
+      list: {
+        label: 'What it covers',
+        ordered: false,
+        items: [
+          'Interests, strengths and what motivates them',
+          'Barriers to learning, including SEND and SEMH needs',
+          'What kind of setting suits them best',
+          'Realistic options: college, training, apprenticeships or work',
+          'The support they will need to succeed there',
         ],
       },
     },

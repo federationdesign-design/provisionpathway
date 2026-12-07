@@ -5,7 +5,11 @@ export const aboutIntro = {
   headline: 'About The Provision Pathway',
   paragraphs: [
     'Provision Pathway is an independent SEND consultancy based in Warwickshire.',
-    'Founded by Farzana Choudhury, who has worked in higher education since 2009. Farzana has always been driven by a passion for helping young people achieve their full potential and has spent years developing a real understanding of what it takes to support young adults and their families toward better outcomes. The team also includes members with extensive experience in SEN and behavioural management, including a BPS-accredited background in psychology.',
+    // Team content from the business plan, described by role as the plan
+    // does. Whether the Mentoring Lead is named is unresolved: see
+    // MENTORING_LEAD_NAMING in PLACEHOLDERS.md.
+    'The Provision Pathway is led by Director Ben Poulter, who runs the business, mentors young people and writes every Pathway Report. Ben holds an MSc in Psychology and a BA in Educational Studies, and has 8 years\u2019 experience in behaviour, welfare and pastoral leadership, SEMH, alternative provision and post-16 pathways.',
+    'Our Mentoring Lead [PLACEHOLDER: Mentoring Lead name, or role only, to be confirmed] leads Pathway Mentoring and is our Designated Safeguarding Lead, with 16 years\u2019 experience across mainstream education, alternative provision, youth justice, community engagement and educational leadership. Our qualified SENCO provides specialist SEND advice, EHCP support and guidance on educational pathways, and holds First Class Honours in Special Educational Needs and Disability and the NPQ for SENCOs. Our Operations Lead supports the Director with the day-to-day running of the business.',
   ],
 };
 
@@ -23,7 +27,7 @@ export const aboutWhatWeDo = {
 
 export const aboutClosing = {
   headline:
-    'Book in a free 20 minute call with a member of our team to find out how The Provision Pathway can support you in your journey.',
+    'Book in a free 20-minute call with a member of our team to find out how The Provision Pathway can support you in your journey.',
 };
 
 export const aboutMeta = {

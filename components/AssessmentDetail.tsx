@@ -33,33 +33,24 @@ export default function AssessmentDetail() {
 
       <div className={styles.detail}>
         <div className={styles.facts}>
-          <p className={styles.block}>
-            <strong className={styles.label}>{details.price.label}</strong>
-            <br />
-            {details.price.body}
-          </p>
-
-          <p className={styles.block}>
-            <strong className={styles.label}>{details.location.label}</strong>{' '}
-            {details.location.body}
-          </p>
-
           <div className={styles.block}>
-            <strong className={styles.label}>{details.included.label}</strong>
+            <strong className={styles.label}>{details.services.label}</strong>
             <ul className={styles.ticks}>
-              {details.included.items.map((item) => (
-                <li className={styles.tickItem} key={item}>
+              {details.services.items.map((item) => (
+                <li className={styles.tickItem} key={item.name}>
                   <TickIcon className={styles.tick} />
-                  <span>{item}</span>
+                  <span>
+                    <strong>{item.name}</strong> {item.body}
+                  </span>
                 </li>
               ))}
             </ul>
           </div>
 
           <p className={styles.block}>
-            <strong className={styles.label}>{details.format.label}</strong>
+            <strong className={styles.label}>{details.start.label}</strong>
             <br />
-            {details.format.body}
+            {details.start.body}
           </p>
         </div>
 

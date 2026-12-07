@@ -73,6 +73,13 @@
   letter-spacing: -0.02em;
 }
 
+.intro {
+  max-width: 52ch;
+  margin-top: var(--stack-s);
+  font-size: var(--t-small);
+  line-height: 1.3;
+}
+
 .services {
   margin-top: var(--stack-m);
 }
@@ -165,13 +172,14 @@
     padding-block: var(--stack-l);
   }
 
+  /* Wide enough for three service columns to keep a readable measure. */
   .panel {
     --panel-pad-top: 2.5vw;
     --panel-pad-x: 3vw;
 
     max-width: none;
     max-height: 100%;
-    width: 64vw;
+    width: 86vw;
     padding: 2.5vw 3vw;
     border-radius: 18px;
   }
@@ -181,9 +189,11 @@
     max-width: none;
   }
 
+  /* One column per service, however many the content layer holds. */
   .services {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-auto-columns: 1fr;
+    grid-auto-flow: column;
     column-gap: 3vw;
   }
 
@@ -195,11 +205,12 @@
     border-left: 1px solid rgba(0, 0, 0, 0.1);
   }
 
+  .intro,
   .block {
     max-width: none;
   }
 
-  /* Both columns stretch to the taller one, so the buttons line up. */
+  /* Every column stretches to the tallest one, so the buttons line up. */
   .cta {
     margin-top: auto;
     padding-top: var(--stack-m);

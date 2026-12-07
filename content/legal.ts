@@ -68,7 +68,7 @@ export const cookiesPolicy: LegalPageContent = {
       heading: 'What we use',
       blocks: [
         'Strictly necessary: we store your cookie choice in your browser’s local storage, so we do not ask you again on every page. It is not a cookie and it is not sent to us. The website itself sets no other cookies.',
-        'Analytics and booking: only if you choose Accept, we load Google Analytics, to understand how the website is used, and Calendly’s booking window, so you can book a consultation without leaving the page. Both set cookies. Nothing from either is loaded until you accept.',
+        'Analytics and booking: only if you choose Accept, we load Google Analytics, to understand how the website is used, and Calendly’s booking window, so you can book a free 20-minute call without leaving the page. Both set cookies. Nothing from either is loaded until you accept.',
         {
           table: {
             caption: 'Cookies and storage used on this website',
@@ -90,7 +90,7 @@ export const cookiesPolicy: LegalPageContent = {
     {
       heading: 'Booking without cookies',
       blocks: [
-        'If you reject cookies, or have not yet chosen, you can still book a consultation. The booking buttons open Calendly in a new tab instead, where Calendly’s own privacy and cookie policies apply.',
+        'If you reject cookies, or have not yet chosen, you can still book a free 20-minute call. The booking buttons open Calendly in a new tab instead, where Calendly’s own privacy and cookie policies apply.',
       ],
     },
     {
@@ -122,7 +122,7 @@ export const privacyPolicy: LegalPageContent = {
       blocks: [
         draftNotice,
         `${company} (company number ${companyNumber}) is the data controller for the personal information collected through this website. Our registered address is ${address}. Our data protection contact is ${dpContact}, who you can reach at ${emailLink}.`,
-        'We are not required to register with the Information Commissioner’s Office (ICO). We confirmed this using the ICO’s registration self-assessment.',
+        'We are registered with the Information Commissioner’s Office (ICO). Our registration number is [PLACEHOLDER: ICO registration number].',
         'This policy explains what personal data we collect through this website, why we collect it, how we use it, and your rights under UK GDPR and the Data Protection Act 2018.',
       ],
     },
@@ -132,7 +132,7 @@ export const privacyPolicy: LegalPageContent = {
         {
           list: [
             'When you send an enquiry through our contact form: your name, email address, telephone number if you give one, how you would like us to contact you, your message, and your agreement to us handling your enquiry.',
-            'When you book a consultation through Calendly: the details you enter in Calendly’s booking form, such as your name and email address.',
+            'When you book a free 20-minute call through Calendly: the details you enter in Calendly’s booking form, such as your name and email address.',
             'When you email us directly: your email address and anything you include in your message.',
             'With your consent only: information about how you use the website, collected by Google Analytics, such as the pages you view, how you arrived, and the type of device and browser you use.',
             'When you visit the website: technical information such as your IP address, which our hosting provider processes in order to deliver the website to you.',
@@ -153,7 +153,7 @@ export const privacyPolicy: LegalPageContent = {
         {
           list: [
             'To reply to your enquiry in the way you prefer. Legal basis: consent, which you give with the checkbox on the contact form.',
-            'To arrange and hold a consultation you have booked. Legal basis: taking steps at your request before entering into a contract.',
+            'To arrange and hold a free 20-minute call you have booked. Legal basis: taking steps at your request before entering into a contract.',
             'To understand how the website is used and improve it. Legal basis: consent, which you give by accepting cookies.',
             'To deliver the website and keep it secure. Legal basis: legitimate interests.',
           ],
@@ -175,7 +175,7 @@ export const privacyPolicy: LegalPageContent = {
           list: [
             'Vercel hosts the website. It processes technical information such as IP addresses to deliver pages, and passes contact form submissions on to be emailed to us without storing them.',
             'Resend sends contact form submissions to our inbox. It receives the contents of your enquiry.',
-            'Calendly handles consultation bookings. It receives the details you enter when you book. If you have accepted cookies, it also sets cookies when the booking window opens on this website.',
+            'Calendly handles bookings for the free 20-minute call. It receives the details you enter when you book. If you have accepted cookies, it also sets cookies when the booking window opens on this website.',
             'Google Analytics 4 measures how the website is used. It receives usage and device information, and only if you have accepted cookies.',
           ],
         },
@@ -189,7 +189,7 @@ export const privacyPolicy: LegalPageContent = {
         {
           list: [
             `Enquiry emails, from the contact form or sent to us directly: ${retention}.`,
-            `Consultation booking records: ${retention}.`,
+            `Booking records for the free 20-minute call: ${retention}.`,
             'Website analytics data: 14 months, the data retention setting in our Google Analytics property.',
             'Your cookie choice: stored in your own browser until you clear it, or until we ask again after changing our cookies policy.',
           ],
@@ -242,7 +242,7 @@ export const termsOfUse: LegalPageContent = {
       blocks: [
         draftNotice,
         `These terms apply to your use of this website, which is run by ${company}, company number ${companyNumber}, registered address ${address} (${emailLink}). By using the website, you agree to these terms.`,
-        'These terms cover the website only. [PLACEHOLDER: whether separate terms apply to assessments and coaching, and where to find them]',
+        'These terms cover the website only. [PLACEHOLDER: whether separate terms apply to mentoring, coaching and assessments, and where to find them]',
       ],
     },
     {
@@ -254,7 +254,7 @@ export const termsOfUse: LegalPageContent = {
     {
       heading: 'Enquiries and bookings',
       blocks: [
-        'Consultations are booked through Calendly, and Calendly’s own terms apply to its booking service. When you use the contact form, we handle your enquiry as set out in our [[Privacy Policy|/privacy-policy]].',
+        'The free 20-minute call is booked through Calendly, and Calendly’s own terms apply to its booking service. When you use the contact form, we handle your enquiry as set out in our [[Privacy Policy|/privacy-policy]].',
       ],
     },
     {

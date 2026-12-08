@@ -33,10 +33,10 @@ export const closingCta = {
 };
 
 export const intro = {
-  eyebrow: 'Provision Pathway is a SEND consultancy based in Warwickshire',
-  subline: 'Run independently from any school',
+  eyebrow: 'The Provision Pathway supports young people aged 16 and over in the Warwickshire & Coventry area.',
+  subline: 'Independent from any school or college',
   body:
-    'We carry out structured, observation-based assessments to build an understanding of a young person\u2019s needs, strengths, and learning style. That assessment becomes the foundation for everything that follows: understanding the right provision, supporting an EHCP draft, and planning what comes next at post-16, including for those who are NEET or at risk of becoming NEET.',
+    'We offer three bespoke services for young people who are disengaged from education or employment. Together they help each young person build confidence, discover their strengths and find the right next step.',
 };
 
 export const hero = {

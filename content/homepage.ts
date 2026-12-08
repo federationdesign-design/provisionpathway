@@ -51,8 +51,8 @@ export const personas = [
     name: 'Meet Sarah:',
     body:
       'Sarah has spent years fighting for support. Ben\u2019s post-16 provision has broken down and he\u2019s now at home, disengaged. She knows the system, but no longer trusts it. She will only engage with someone who listens quickly and offers a credible next step.',
-    image: '/assets/meet-sarah-img.png',
-    imageAlt: 'A parent waiting outside a consultation room with her son',
+    image: '/assets/meet-sarah-img.jpg',
+    imageAlt: 'A parent sitting at a kitchen table, looking at a laptop',
   },
   {
     id: 'claire',
@@ -60,7 +60,7 @@ export const personas = [
     body:
       'Claire has heard a different explanation from every professional. School, CAMHS, GP and private specialists all seem to see a different version of Ava. Ava is at home and declining. Claire is overloaded, guilty and desperate for one clear picture of what is happening.',
     image: '/assets/meetclair.jpg',
-    imageAlt: 'A parent sitting alone at a kitchen counter with a cup of tea',
+    imageAlt: 'A parent sitting at a table, resting her head on her hand',
   },
   {
     id: 'james',
@@ -68,7 +68,7 @@ export const personas = [
     body:
       'James is practical and action-focused. He accepts that Leo needs help and wants options, timelines and a defined next step. He has researched widely and is ready to pay for support, but he has little patience for vague advice or long waiting lists.',
     image: '/assets/meetjames.jpg',
-    imageAlt: 'A parent at a table reading paperwork, head in hand',
+    imageAlt: 'A parent sitting on a sofa, hand to his mouth, looking concerned',
   },
 ];
 
@@ -118,7 +118,7 @@ export const quote = {
   text:
     'My biggest problem was not having a vision of my future self. It felt impossible to see any future that didn\u2019t involve my bedroom walls until my folks helped me confront and focus on my problems',
   image: '/assets/boy-profile.jpg',
-  imageAlt: 'A young person sitting at a desk at home',
+  imageAlt: 'A young person outdoors with headphones around his neck',
 };
 
 export const signposts = [
